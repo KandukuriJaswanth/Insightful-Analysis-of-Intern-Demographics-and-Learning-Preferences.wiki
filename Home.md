@@ -1,7 +1,3 @@
-Certainly! Here's a **professionally refined version** of the comprehensive report for **TASK-1: Analyzing Interns Data**, designed to reflect high academic and corporate standards.
-
----
-
 ## **TASK-1: Analyzing Interns Data**
 
 ### *Comprehensive Project Report*
